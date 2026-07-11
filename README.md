@@ -57,8 +57,8 @@ I've built and operated production systems for some of the largest airline and O
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hailong2107&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hailong2107&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=hailong2107&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=hailong2107&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
