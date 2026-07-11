@@ -1,0 +1,90 @@
+<svg width="440" height="640" viewBox="0 0 440 640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3a2f0e"/>
+      <stop offset="45%" stop-color="#151515"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="goldEdge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6e27a"/>
+      <stop offset="30%" stop-color="#d4af37"/>
+      <stop offset="60%" stop-color="#a97c1f"/>
+      <stop offset="100%" stop-color="#f6e27a"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff3c4"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#a97c1f"/>
+    </linearGradient>
+    <radialGradient id="photoGlow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#3a3020"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
+    </radialGradient>
+    <pattern id="hex" width="28" height="24.2" patternUnits="userSpaceOnUse" patternTransform="translate(0,0)">
+      <path d="M14 0 L28 7 L28 17.2 L14 24.2 L0 17.2 L0 7 Z" fill="none" stroke="#d4af37" stroke-width="0.4" opacity="0.18"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <path d="M220 8 L420 78 Q432 82 432 95 L432 470 Q432 540 388 578 L232 630 Q220 634 208 630 L52 578 Q8 540 8 470 L8 95 Q8 82 20 78 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card shape -->
+  <path d="M220 8 L420 78 Q432 82 432 95 L432 470 Q432 540 388 578 L232 630 Q220 634 208 630 L52 578 Q8 540 8 470 L8 95 Q8 82 20 78 Z"
+        fill="url(#goldEdge)"/>
+  <path d="M223 14 L414 82 Q426 86 426 97 L426 470 Q426 536 384 572 L230 623 Q220 626 210 623 L56 572 Q14 536 14 470 L14 97 Q14 86 26 82 Z"
+        fill="url(#goldBg)"/>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="440" height="640" fill="url(#hex)"/>
+    <!-- Photo silhouette area -->
+    <rect x="90" y="140" width="260" height="260" fill="url(#photoGlow)"/>
+    <g transform="translate(220,255)">
+      <!-- Minimal avatar silhouette -->
+      <circle cx="0" cy="-28" r="52" fill="#1c1c1c" stroke="#d4af37" stroke-width="2" opacity="0.9"/>
+      <path d="M-95 100 Q-95 10 0 10 Q95 10 95 100 Z" fill="#1c1c1c" stroke="#d4af37" stroke-width="2" opacity="0.9"/>
+    </g>
+  </g>
+
+  <!-- Top-left rating block -->
+  <text x="46" y="108" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="url(#goldText)" text-anchor="middle">99</text>
+  <text x="46" y="140" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1" fill="url(#goldText)" text-anchor="middle">TL</text>
+
+  <!-- Flag + club marker -->
+  <g transform="translate(46,158)">
+    <rect x="-18" y="0" width="36" height="22" rx="2" fill="#DA251D"/>
+    <polygon points="0,4 2.2,10.5 9.2,10.5 3.5,14.5 5.6,21 0,17 -5.6,21 -3.5,14.5 -9.2,10.5 -2.2,10.5" fill="#FFCD00"/>
+  </g>
+  <text x="46" y="200" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#f6e27a" text-anchor="middle">247</text>
+
+  <!-- Name -->
+  <text x="220" y="440" font-family="Arial Black, Arial, sans-serif" font-size="34" font-weight="900" letter-spacing="2" fill="url(#goldText)" text-anchor="middle">NGUYEN HAI LONG</text>
+  <rect x="90" y="452" width="260" height="2" fill="#d4af37" opacity="0.6"/>
+
+  <!-- Stats -->
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="url(#goldText)">
+    <text x="110" y="500" text-anchor="middle">96</text>
+    <text x="220" y="500" text-anchor="middle">95</text>
+    <text x="330" y="500" text-anchor="middle">93</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#c9a94e">
+    <text x="110" y="518" text-anchor="middle">API</text>
+    <text x="220" y="518" text-anchor="middle">SHIP</text>
+    <text x="330" y="518" text-anchor="middle">PAY</text>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="url(#goldText)">
+    <text x="110" y="558" text-anchor="middle">94</text>
+    <text x="220" y="558" text-anchor="middle">97</text>
+    <text x="330" y="558" text-anchor="middle">92</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#c9a94e">
+    <text x="110" y="576" text-anchor="middle">AI</text>
+    <text x="220" y="576" text-anchor="middle">ARCH</text>
+    <text x="330" y="576" text-anchor="middle">LEAD</text>
+  </g>
+
+  <line x1="220" y1="480" x2="220" y2="588" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+
+  <!-- Footer -->
+  <text x="220" y="610" font-family="Arial, sans-serif" font-size="13" letter-spacing="3" fill="#8a7226" text-anchor="middle">TRAVEL &amp; AIRLINE TECHNOLOGY</text>
+</svg>
